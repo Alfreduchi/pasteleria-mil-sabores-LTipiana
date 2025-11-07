@@ -1,0 +1,188 @@
+body {
+  background-color: #fff8f0;
+  color: #4a2c2a;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.text-brown {
+  color: #8b4513;
+}
+
+.btn-danger {
+  background-color: #f08080;
+  border: none;
+}
+
+.btn-danger:hover {
+  background-color: #c75a5a;
+}
+
+.navbar {
+  background: linear-gradient(90deg, #ffb6c1, #ffe4e1);
+}
+
+.producto-img {
+  transition: opacity 0.4s ease;
+}
+
+.producto-img:hover {
+  opacity: 0.7;
+}
+
+.table th {
+  background-color: #ffe4e1 !important;
+}
+input.form-control:focus {
+  box-shadow: 0 0 5px #f08080;
+  border-color: #f08080;
+}
+
+.nav-link {
+  color: #4a2c2a !important;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #c75a5a !important;
+}
+
+.dropdown-menu {
+  border-radius: 10px;
+  border: 1px solid #ffc0cb;
+}
+
+.navbar {
+  background: linear-gradient(90deg, #ffe4e1, #fff5f5);
+}
+
+.text-brown {
+  color: #8b4513 !important;
+}
+
+.producto-img {
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.producto-img:hover {
+  transform: scale(1.05);
+  opacity: 0.8;
+}
+
+.card {
+  border: none;
+  border-radius: 15px;
+}
+
+.card:hover {
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* --- Estilo uniforme para imágenes de productos --- */
+.producto-card {
+  height: 100%;
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.producto-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+.producto-img {
+  width: 100%;
+  height: 220px; /* 👈 Ajusta esta altura si quieres más o menos */
+  object-fit: cover; /* 🔥 mantiene la proporción y recorta si es necesario */
+  border-bottom: 1px solid #f2f2f2;
+}
+
+/* --- Ajustes generales de la tarjeta --- */
+.card-body {
+  padding: 15px;
+}
+
+.card-title {
+  font-weight: 600;
+  color: #4a2c2a;
+}
+
+.text-muted {
+  font-size: 0.9rem;
+}
+
+.carousel img {
+  height: 400px;
+  object-fit: cover;
+}
+
+.card img {
+  height: 220px;
+  object-fit: cover;
+  transition: 0.3s ease;
+}
+
+.card img:hover {
+  opacity: 0.85;
+  transform: scale(1.03);
+}
+
+/* Efectos para las tarjetas de blogs */
+.blog-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.blog-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Imagen de la tarjeta */
+.blog-img-container {
+  position: relative;
+  overflow: hidden;
+  height: 260px;
+}
+.blog-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+.blog-card:hover .blog-img {
+  transform: scale(1.1);
+}
+
+/* Overlay superior (etiqueta “Nuevo”) */
+.blog-overlay {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+}
+
+/* Banner del blog */
+.blog-banner {
+  transition: transform 0.4s ease;
+}
+.blog-banner:hover {
+  transform: scale(1.02);
+}
+
+/* Tarjetas de recomendación */
+.card:hover {
+  transform: translateY(-5px);
+  transition: 0.3s ease;
+}
+
+/* Texto */
+.blog-content p {
+  font-size: 1.1rem;
+  color: #555;
+  line-height: 1.8;
+}
+
+.card:hover {
+  transform: scale(1.03);
+  transition: transform 0.3s ease;
+}
